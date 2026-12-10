@@ -1,0 +1,6 @@
+DirectoryIndex index.php index.html index.htm default.htm
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
